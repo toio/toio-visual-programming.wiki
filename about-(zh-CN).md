@@ -5,7 +5,7 @@ Sony Interactive Entertainment Inc. (“本公司”)可能会使用Cookie和类
 
 ### Adobe Analytics
 1. 工具提供商: Adobe Inc.
-1. Adobe 隐私中心
+1. [Adobe 隐私中心](https://www.adobe.com/cn/privacy.html)
 1. 通过工具收集的信息：顾客的可视化编程环境（测试版）的使用情况（访问情况、流量、路径等
 
 ## 免责事项
